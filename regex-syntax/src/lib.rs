@@ -164,7 +164,6 @@ The following features are available:
   [`Ast`](crate::ast::Ast) type. This feature is disabled by default.
 */
 
-#![no_std]
 #![forbid(unsafe_code)]
 #![deny(missing_docs, rustdoc::broken_intra_doc_links)]
 #![warn(missing_debug_implementations)]

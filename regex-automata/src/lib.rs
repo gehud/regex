@@ -541,8 +541,6 @@ enables `alloc` and `nfa-thompson`.
 
 */
 
-// We are no_std.
-#![no_std]
 // All APIs need docs!
 #![deny(missing_docs)]
 // Some intra-doc links are broken when certain features are disabled, so we

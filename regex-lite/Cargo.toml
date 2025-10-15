@@ -14,6 +14,9 @@ edition = "2021"
 rust-version = "1.65"
 autotests = false
 
+[lib]
+crate-type = ["lib", "dylib"]
+
 # Features are documented in the "Crate features" section of the crate docs:
 # https://docs.rs/regex-lite/*/#crate-features
 #

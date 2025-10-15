@@ -845,7 +845,6 @@ idea to start with conservative limits on `m` and `n`, and then carefully
 increase them as needed.
 */
 
-#![no_std]
 // I'm not ideologically opposed to allowing non-safe code in this crate, but
 // IMO it needs really excellent justification. One likely place where this
 // could show up is if and when we support a non-std alloc mode. In that case,

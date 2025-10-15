@@ -1316,7 +1316,6 @@ of substrings to search for is relatively small. The `regex` crate also uses
 this for literal optimizations.
 */
 
-#![no_std]
 #![deny(missing_docs)]
 #![cfg_attr(feature = "pattern", feature(pattern))]
 // This adds Cargo feature annotations to items in the rustdoc output. Which is
